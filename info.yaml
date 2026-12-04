@@ -1,0 +1,41 @@
+project:
+  title: "UART to I2C Bridge"
+  author: "UART to I2C Bridge contributors"
+  discord: ""
+  description: "UART-controlled I2C controller with repeated START, ACK/NACK and clock stretching"
+  language: "Verilog"
+  clock_hz: 10000000
+  tiles: "1x1"
+  top_module: "tt_um_uart_i2c_bridge"
+  source_files:
+    - "tt_um_uart_i2c_bridge.v"
+    - "uart.v"
+    - "i2c_master.v"
+
+pinout:
+  ui[0]: "UART RX"
+  ui[1]: ""
+  ui[2]: ""
+  ui[3]: ""
+  ui[4]: ""
+  ui[5]: ""
+  ui[6]: ""
+  ui[7]: ""
+  uo[0]: "UART TX"
+  uo[1]: ""
+  uo[2]: ""
+  uo[3]: ""
+  uo[4]: ""
+  uo[5]: ""
+  uo[6]: ""
+  uo[7]: ""
+  uio[0]: "I2C SCL (open drain)"
+  uio[1]: "I2C SDA (open drain)"
+  uio[2]: ""
+  uio[3]: ""
+  uio[4]: ""
+  uio[5]: ""
+  uio[6]: ""
+  uio[7]: ""
+
+yaml_version: 6

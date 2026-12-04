@@ -1,0 +1,14 @@
+name: test
+on: [push, workflow_dispatch]
+
+jobs:
+  rtl:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v6
+      - name: Install Icarus Verilog
+        run: sudo apt-get update && sudo apt-get install -y iverilog
+      - name: Run the UART and I2C transaction test
+        run: |
+          iverilog -g2012 -s tb_bridge -o bridge.vvp src/*.v test/tb_bridge.sv
+          vvp bridge.vvp

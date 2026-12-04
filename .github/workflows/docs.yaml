@@ -1,0 +1,12 @@
+name: docs
+on: [push, workflow_dispatch]
+
+jobs:
+  docs:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v6
+      - name: Build the project datasheet
+        uses: TinyTapeout/tt-gds-action/docs@ttgf26c
+        with:
+          pdk: gf180mcuD

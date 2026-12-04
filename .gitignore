@@ -1,0 +1,10 @@
+__pycache__/
+*.vvp
+*.vcd
+*.fst
+*.jou
+*.log
+*.pb
+xsim.dir/
+runs/
+tt_submission/
