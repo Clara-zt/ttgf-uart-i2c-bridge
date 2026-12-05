@@ -16,3 +16,16 @@ jobs:
     steps:
       - name: Run Tiny Tapeout Precheck
         uses: TinyTapeout/tt-gds-action/precheck@ttgf26c
+
+  viewer:
+    needs: gds
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+    steps:
+      - name: Publish the GF180 layout viewer
+        uses: TinyTapeout/tt-gds-action/viewer@ttgf26c
